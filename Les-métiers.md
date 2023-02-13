@@ -6,3 +6,5 @@ Le métier de mineur permet de gagner de l'xp en minant de la pierre et des mine
 * Netherrack -> 5 XP
 *  ->  XP
 *  ->  XP
+*  ->  XP
+*  ->  XP
