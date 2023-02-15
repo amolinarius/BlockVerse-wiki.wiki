@@ -8,7 +8,7 @@ Comme cité ci-dessus, _OptiFine_ est nécessaire au bon fonctionnement du serve
 * Cliquez [ici](https://optifine.net/adloadx?f=OptiFine_1.19.2_HD_U_I1.jar) pour installer _OptiFine 1.19.2_
 * CLiquez sur _Download_ une fois la page chargée
 * Une fois le téléchargement terminé, assurez-vous d'avoir lancé le jeu en 1.19.2 au moins une fois et de n'avoir aucune fenêtre de Minecraft ou de ses launchers ouverte
-* Double-cliquez sur l'exécutable dans votre dossier de téléchargements
+* Double-cliquez sur le fichier _jar_ dans votre dossier de téléchargements
 * Sur la fenêtre qui s'est ouverte, écrivez le chemin d'accès au dossier de votre Minecraft (_par défaut AppData/.minecraft_)
 * Cliquez sur Install et attendez que la barre de chargement soit complète et qu'une nouvelle fenêtre s'ouvre
 * Vous avez terminé !
