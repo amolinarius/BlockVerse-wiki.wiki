@@ -5,7 +5,8 @@ Pour que le pack de texture fonctionne correctement, il faut utiliser _OptiFine_
 
 ## Installer OptiFine
 Comme cité ci-dessus, _OptiFine_ est nécessaire au bon fonctionnement du serveur. Voici un guide pour l'installer :
-* Cliquer [ici](https://optifine.net/downloadx?f=OptiFine_1.19.2_HD_U_I1.jar&x=be9acbf8d403969562c7a6255304948d) pour installer _OptiFine 1.19.2_
+* Cliquez [ici](https://optifine.net/adloadx?f=OptiFine_1.19.2_HD_U_I1.jar) pour installer _OptiFine 1.19.2_
+* CLiquez sur _Download_ une fois la page chargée
 * Une fois le téléchargement terminé, assurez-vous d'avoir lancé le jeu en 1.19.2 au moins une fois et de n'avoir aucune fenêtre de Minecraft ou de ses launchers ouverte
 * Double-cliquez sur l'exécutable dans votre dossier de téléchargements
 * Sur la fenêtre qui s'est ouverte, écrivez le chemin d'accès au dossier de votre Minecraft (_par défaut AppData/.minecraft_)
